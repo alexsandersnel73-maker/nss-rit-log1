@@ -1,10 +1,17 @@
-const CACHE_NAME = 'ritlog-v15';
+const CACHE_NAME = 'ritlog-v16';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) =>
-      cache.addAll(['./', './index.html', './manifest.webmanifest', './icon.svg']).catch(() => undefined)
+      cache.addAll([
+        './',
+        './index.html',
+        './manifest.webmanifest',
+        './icon.svg',
+        './assets/index-BVdlP6pd.js?v=16',
+        './assets/index-DIOsdGJ4.css?v=16'
+      ]).catch(() => undefined)
     )
   );
 });
